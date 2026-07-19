@@ -1,0 +1,1461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Falguni Mahajan — Strategy, Impact & Execution</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --navh: 56px; }
+  html, body { margin: 0; padding: 0; background: #f6f1e4; }
+  body { padding-top: var(--navh); }
+  #topnav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 44px; background: #f6f1e4;
+    border-bottom: 1px solid rgba(22,38,31,.08); box-sizing: border-box;
+  }
+  #topnav .logo {
+    font-weight: 700; font-size: 18px; color: #1c2b24;
+    font-family: 'Source Serif 4', serif; cursor: pointer;
+  }
+  #topnav .links { display: flex; align-items: center; gap: 32px; flex-wrap: wrap; }
+  #topnav a {
+    text-decoration: none; color: #1c2b24; font-weight: 600; font-size: 14px;
+    font-family: 'Inter', sans-serif; cursor: pointer;
+  }
+  #topnav a.pill { background: #1c2b24; color: #f6f1e4; padding: 9px 18px; border-radius: 22px; }
+  /* --- Social icons in top nav --- */
+  #topnav .socials { display: inline-flex; align-items: center; gap: 14px; }
+  #topnav .socials a { display: inline-flex; align-items: center; justify-content: center; line-height: 0; }
+  #topnav .socials svg {
+    width: 18px; height: 18px; fill: #1c2b24;
+    transition: transform .25s ease, fill .25s ease, opacity .25s ease;
+  }
+  #topnav .socials a:hover svg { transform: scale(1.18); }
+  #topnav .socials a.sm-linkedin:hover svg { fill: #0A66C2; }
+  #topnav .socials a.sm-youtube:hover svg { fill: #FF0000; }
+  #topnav .socials a.sm-instagram:hover svg { fill: #E4405F; }
+  @media (max-width: 760px) {
+    #topnav { padding: 12px 18px; }
+    #topnav .links { gap: 16px; }
+    #topnav .socials { gap: 10px; }
+    #topnav .socials svg { width: 16px; height: 16px; }
+  }
+  .sec {
+    position: relative; height: calc(100vh - var(--navh));
+    overflow: hidden; scroll-margin-top: var(--navh);
+  }
+  .sec > iframe, #sec-story .pin > iframe {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    border: 0; display: block; background: #f6f1e4;
+  }
+  #sec-story { height: 850vh; scroll-margin-top: var(--navh); } /* refined by JS */
+  #sec-story .pin {
+    position: sticky; top: var(--navh);
+    height: calc(100vh - var(--navh)); overflow: hidden;
+  }
+</style>
+</head>
+<body>
+
+<nav id="topnav">
+  <span class="logo" data-goto="sec-hero">Falguni Mahajan</span>
+  <div class="links">
+    <a data-goto="sec-story">Career</a>
+    <a data-goto="sec-threads">Threads</a>
+    <a data-goto="sec-room">Skills</a>
+    <a data-goto="sec-quests">Personal Life</a>
+    <a data-goto="sec-map">Where am I?</a>
+    <span class="socials">
+      <a class="sm-linkedin" href="https://linkedin.com/in/falgunimahajan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      </a>
+      <a class="sm-youtube" href="https://youtube.com/@falguni_mahajan?si=YQYHBtLWRsqzjC4a" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      </a>
+      <a class="sm-instagram" href="https://www.instagram.com/falgunimahajan/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></svg>
+      </a>
+    </span>
+    <a class="pill" href="mailto:fmahajan22@gmail.com">Say hello</a>
+  </div>
+</nav>
+
+<div class="sec" id="sec-hero"><iframe title="Hero" srcdoc="<!DOCTYPE html>
+<html>
+<head>
+<title>Falguni Mahajan — Strategy, Impact &amp; Execution</title>
+<meta charset=&quot;utf-8&quot;>
+<meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;>
+<script src=&quot;./support.js&quot;></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;>
+  <link href=&quot;https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&amp;amp;family=Inter:wght@400;500;600;700&amp;amp;display=swap&quot; rel=&quot;stylesheet&quot;>
+  <style>
+    @view-transition { navigation: auto; }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    body { margin: 0; -webkit-font-smoothing: antialiased; }
+    a { color: #1f6f5c; }
+    a:hover { color: #14493d; }
+  </style>
+</helmet>
+
+<div style=&quot;position:relative; width:100%; height:100vh; min-height:540px; background:#f6f1e4; overflow:hidden; font-family:'Inter',sans-serif; display:flex; flex-direction:column;&quot; data-screen-label=&quot;Page 1 — Hero&quot;>
+
+  <!-- diagonal green wash -->
+  <div style=&quot;position:absolute; inset:0; background:
+      linear-gradient(115deg, #f6f1e4 0%, #f6f1e4 42%, #dce9d4 58%, #cfe1c4 100%);
+      z-index:0;&quot;></div>
+
+  <!-- NAV (frozen) -->
+  <div style=&quot;position:sticky; top:0; z-index:5; flex:none; display:flex; align-items:center; justify-content:space-between; padding:16px 44px; background:#f6f1e4; border-bottom:1px solid rgba(22,38,31,.08);&quot;>
+    <span style=&quot;font-weight:700; font-size:18px; color:#1c2b24; font-family:'Source Serif 4',serif;&quot;>Falguni Mahajan</span>
+    <div style=&quot;display:flex; align-items:center; gap:32px;&quot;>
+      <a href=&quot;story.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Career</a>
+      <a href=&quot;threads.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Threads</a>
+      <a href=&quot;room.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Skills</a>
+      <a href=&quot;quests.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Personal Life</a><a href=&quot;map.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Where am I?</a>
+      <a href=&quot;mailto:fmahajan22@gmail.com&quot; style=&quot;text-decoration:none; background:#1c2b24; color:#f6f1e4; font-weight:600; font-size:14px; padding:9px 18px; border-radius:22px;&quot;>Say hello</a>
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div style=&quot;position:relative; z-index:2; flex:1; min-height:0; display:flex; gap:28px; max-width:1440px; width:100%; margin:0 auto; padding:18px 44px 16px; box-sizing:border-box;&quot;>
+
+    <!-- left column -->
+    <div style=&quot;flex:1.55; display:flex; flex-direction:column; justify-content:center; min-width:0;&quot;>
+      <div>
+        <div style=&quot;display:flex; align-items:center; gap:8px; margin-bottom:14px;&quot;>
+          <span style=&quot;width:8px; height:8px; border-radius:50%; background:#6fbf5a; display:inline-block;&quot;></span>
+          <span style=&quot;font-size:12px; font-weight:700; letter-spacing:.09em; color:#1c2b24;&quot;>CURRENTLY IN PARIS · ZERO TOLERANCE FOR “GOOD-ENOUGH”</span>
+        </div>
+
+        <h1 style=&quot;font-family:'Source Serif 4',serif; font-weight:700; font-size:clamp(44px, 7.5vh, 92px); line-height:1.06; color:#16261f; margin:0 0 clamp(16px,3vh,32px); letter-spacing:-0.01em;&quot;>
+          The first problem I ever tried to fix was a
+          <span style=&quot;position:relative; display:inline-block;&quot;>
+            sitcom ending.
+            <svg viewBox=&quot;0 0 300 24&quot; style=&quot;position:absolute; left:0; bottom:-10px; width:100%; height:16px;&quot; preserveAspectRatio=&quot;none&quot;>
+              <path d=&quot;M2,14 C60,4 240,4 298,14&quot; stroke=&quot;#4fb3a3&quot; stroke-width=&quot;8&quot; fill=&quot;none&quot; stroke-linecap=&quot;round&quot;></path>
+            </svg>
+          </span>
+        </h1>
+
+        <p style=&quot;font-size:clamp(16px,2.3vh,20px); line-height:1.55; color:#33443b; max-width:560px; margin:0 0 clamp(16px,3vh,32px);&quot;>
+          I was a teenager, it was How I Met Your Mother, and I genuinely believed it deserved better. That instinct never left; it just found bigger targets. I'm <strong style=&quot;color:#16261f;&quot;>Falguni</strong>. I can't walk past a thing that could work better. It's less a skill, more a condition.
+        </p>
+
+        <div style=&quot;display:flex; align-items:center; gap:16px; margin-bottom:0;&quot;>
+          <a href=&quot;story.html&quot; style=&quot;text-decoration:none; display:inline-flex; align-items:center; gap:8px; background:#4fb3a3; color:#0f2019; font-weight:700; font-size:clamp(15px,2vh,18px); padding:clamp(12px,2vh,18px) 28px; border-radius:30px;&quot;>
+            Come see where the condition led
+            <span aria-hidden=&quot;true&quot;>↓</span>
+          </a>
+          <a href=&quot;falguni-mahajan-cv.pdf&quot; download=&quot;Falguni-Mahajan-CV.pdf&quot; style=&quot;text-decoration:none; display:inline-flex; align-items:center; background:#f6f1e4; color:#16261f; font-weight:700; font-size:clamp(15px,2vh,18px); padding:clamp(12px,2vh,18px) 28px; border-radius:30px; border:1.5px solid #16261f;&quot;>
+            Download CV
+          </a>
+        </div>
+      </div>
+
+      <!-- stats row -->
+      <div style=&quot;display:flex; gap:0; border-top:1px solid rgba(22,38,31,.15); padding-top:clamp(14px,2.5vh,26px); margin-top:clamp(16px,3vh,32px); max-width:660px;&quot;>
+        <div style=&quot;flex:1; padding-right:22px;&quot;>
+          <div style=&quot;font-family:'Source Serif 4',serif; font-weight:700; font-size:clamp(24px,3.6vh,34px); color:#16261f;&quot;>75+</div>
+          <div style=&quot;font-size:13px; color:#4c5c53; margin-top:4px;&quot;>students guided through admissions</div>
+        </div>
+        <div style=&quot;flex:1; padding:0 22px; border-left:1px solid rgba(22,38,31,.15);&quot;>
+          <div style=&quot;font-family:'Source Serif 4',serif; font-weight:700; font-size:clamp(24px,3.6vh,34px); color:#16261f;&quot;>€22K+</div>
+          <div style=&quot;font-size:13px; color:#4c5c53; margin-top:4px;&quot;>first-year revenue, built solo</div>
+        </div>
+        <div style=&quot;flex:1; padding:0 22px; border-left:1px solid rgba(22,38,31,.15);&quot;>
+          <div style=&quot;font-family:'Source Serif 4',serif; font-weight:700; font-size:clamp(24px,3.6vh,34px); color:#16261f;&quot;>17</div>
+          <div style=&quot;font-size:13px; color:#4c5c53; margin-top:4px;&quot;>DEI projects led pan-India</div>
+        </div>
+        <div style=&quot;flex:1; padding-left:22px; border-left:1px solid rgba(22,38,31,.15);&quot;>
+          <div style=&quot;font-family:'Source Serif 4',serif; font-weight:700; font-size:clamp(24px,3.6vh,34px); color:#16261f;&quot;>8+</div>
+          <div style=&quot;font-size:13px; color:#4c5c53; margin-top:4px;&quot;>countries worked in</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- right column: circular character badge -->
+    <div style=&quot;flex:1; display:flex; align-items:center; justify-content:center; min-width:0;&quot;>
+      <div style=&quot;position:relative; width:min(38vw, 380px); aspect-ratio:1/1; max-width:380px;&quot;>
+        <svg viewBox=&quot;0 0 340 340&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; animation: spin 26s linear infinite;&quot;>
+          <defs>
+            <path id=&quot;circlePath&quot; d=&quot;M 170,170 m -140,0 a 140,140 0 1,1 280,0 a 140,140 0 1,1 -280,0&quot; fill=&quot;none&quot;></path>
+          </defs>
+          <text font-family=&quot;Inter, sans-serif&quot; font-weight=&quot;700&quot; font-size=&quot;12.5&quot; letter-spacing=&quot;2&quot; fill=&quot;#3a7d6e&quot;>
+            <textPath href=&quot;#circlePath&quot; startOffset=&quot;0%&quot;>
+              GO-GETTER · CURIOUS · BUILDER · EXTREME · GO-GETTER · CURIOUS · BUILDER · EXTREME ·
+            </textPath>
+          </text>
+        </svg>
+        
+        <div style=&quot;position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); display:flex; align-items:center; justify-content:center;&quot;>
+          <img src=&quot;falguni_retro_walking.gif&quot; alt=&quot;Falguni pixel character&quot; style=&quot;width: 565px; height: 247px; min-width: 144px; image-rendering: pixelated&quot;>
+        </div>
+        <div style=&quot;position:absolute; left:50%; bottom:-36px; transform:translateX(-50%); text-align:center; white-space:nowrap;&quot;>
+          <div style=&quot;font-size:11px; font-weight:700; letter-spacing:.08em; color:#16261f; margin-bottom:4px;&quot;>SCROLL TO BEGIN</div>
+          <div style=&quot;font-size:14px; color:#16261f;&quot;>↓</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</x-dc>
+<script type=&quot;text/x-dc&quot; data-dc-script data-props=&quot;{&amp;quot;$preview&amp;quot;:{&amp;quot;width&amp;quot;:1440,&amp;quot;height&amp;quot;:900}}&quot;></script>
+</body>
+</html>
+"></iframe></div>
+<div id="sec-story"><div class="pin"><iframe title="Story" srcdoc="<!DOCTYPE html>
+<html>
+<head>
+<title>Story — Falguni Mahajan</title>
+<meta charset=&quot;utf-8&quot;>
+<meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;>
+<script src=&quot;./support.js&quot;></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;>
+  <link href=&quot;https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&amp;amp;family=Inter:wght@400;500;600;700&amp;amp;display=swap&quot; rel=&quot;stylesheet&quot;>
+  <style>
+    @view-transition { navigation: auto; }
+    body { margin: 0; -webkit-font-smoothing: antialiased; }
+    a { color: #1f6f5c; }
+    a:hover { color: #14493d; }
+  </style>
+</helmet>
+
+<div id=&quot;p2-scroll&quot; style=&quot;position:relative; height:800vh; font-family:'Inter',sans-serif;&quot; data-screen-label=&quot;Page 2 — Neighbourhood&quot;>
+
+  <div style=&quot;position:sticky; top:0; height:100vh; overflow:hidden; background:#f6f1e4; display:flex; flex-direction:column;&quot;>
+
+    <!-- NAV -->
+    <div style=&quot;flex:none; display:flex; align-items:center; justify-content:space-between; padding:16px 44px; background:#f6f1e4; border-bottom:1px solid rgba(22,38,31,.08); position:relative; z-index:6;&quot;>
+      <span style=&quot;font-weight:700; font-size:18px; color:#1c2b24; font-family:'Source Serif 4',serif;&quot;>Falguni Mahajan</span>
+      <div style=&quot;display:flex; align-items:center; gap:32px;&quot;>
+        <a href=&quot;story.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Career</a>
+        <a href=&quot;threads.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Threads</a>
+        <a href=&quot;room.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Skills</a>
+        <a href=&quot;quests.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Personal Life</a><a href=&quot;map.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Where am I?</a>
+        <a href=&quot;mailto:fmahajan22@gmail.com&quot; style=&quot;text-decoration:none; background:#1c2b24; color:#f6f1e4; font-weight:600; font-size:14px; padding:9px 18px; border-radius:22px;&quot;>Say hello</a>
+      </div>
+    </div>
+
+    <!-- TITLE -->
+    <div style=&quot;flex:none; text-align:center; padding:10px 44px 6px; position:relative; z-index:6; background:#f6f1e4;&quot;>
+      <h1 style=&quot;font-family:'Source Serif 4',serif; font-weight:700; font-size:clamp(20px,2.4vw,30px); line-height:1.15; color:#16261f; margin:0 0 4px;&quot;>
+        Every house here was a problem I moved into.
+      </h1>
+    </div>
+
+    <!-- PATH STAGE -->
+    <div id=&quot;p2-path-container&quot; style=&quot;position:relative; flex:1; margin:0; overflow:hidden; background:#8fc99a;&quot;>
+
+      <img id=&quot;p2-bg&quot; src=&quot;assets-neighbourhood-bg-trim.png&quot; alt=&quot;&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; object-fit:contain; object-position:center; image-rendering:pixelated; z-index:0;&quot;>
+
+      <!-- forest fill above and below the map (tiled from the map's own border trees) -->
+      <div style=&quot;position:absolute; left:0; right:0; top:0; height:{{ forestTopH }}px; background-image:url('assets-forest-tile.png'); background-size:{{ forestTileW }}px {{ forestTileH }}px; background-position:{{ forestOffX }}px bottom; background-repeat:repeat; image-rendering:pixelated; z-index:1;&quot;></div>
+      <div style=&quot;position:absolute; top:0; bottom:0; left:0; width:{{ forestSideW }}px; background-image:url('assets-forest-tile.png'); background-size:{{ forestTileW }}px {{ forestTileH }}px; background-position:right {{ forestOffY }}px; background-repeat:repeat; image-rendering:pixelated; z-index:1;&quot;></div>
+      <div style=&quot;position:absolute; top:0; bottom:0; right:0; width:{{ forestSideW }}px; background-image:url('assets-forest-tile.png'); background-size:{{ forestTileW }}px {{ forestTileH }}px; background-position:left {{ forestOffY }}px; background-repeat:repeat; image-rendering:pixelated; z-index:1;&quot;></div>
+      <div style=&quot;position:absolute; left:0; right:0; bottom:0; height:{{ forestBotH }}px; background-image:url('assets-forest-tile.png'); background-size:{{ forestTileW }}px {{ forestTileH }}px; background-position:{{ forestOffX }}px top; background-repeat:repeat; image-rendering:pixelated; z-index:1;&quot;></div>
+
+
+      <!-- houses: click zone + terrace label (positions mapped to the bg image) -->
+      <sc-for list=&quot;{{ houses }}&quot; as=&quot;h&quot; hint-placeholder-count=&quot;6&quot;>
+        <div onClick=&quot;{{ h.go }}&quot; title=&quot;{{ h.title }}&quot; style=&quot;position:absolute; left:{{ h.zx }}px; top:{{ h.zy }}px; width:{{ h.zw }}px; height:{{ h.zh }}px; transform:translate(-50%,-50%); cursor:pointer; z-index:5;&quot;></div>
+        <div onClick=&quot;{{ h.go }}&quot; style=&quot;position:absolute; left:{{ h.lx }}px; top:{{ h.ly }}px; transform:translate(-50%,-50%); display:flex; align-items:center; gap:5px; z-index:6; cursor:pointer;&quot;>
+          <span style=&quot;font-size:10px; font-weight:700; color:#16261f; background:#fff; border:1.5px solid #16261f; border-radius:8px; padding:1px 6px;&quot;>{{ h.num }}</span>
+          <span style=&quot;font-size:11px; font-weight:700; color:#16261f; background:#fff; border:1px solid rgba(22,38,31,.25); border-radius:6px; padding:2px 8px; white-space:nowrap;&quot;>{{ h.title }}</span>
+        </div>
+      </sc-for>
+
+      <!-- thought bubble: fixed over the map centre, trailing dots point at the active house -->
+      <sc-if value=&quot;{{ activeIdx }}&quot; hint-placeholder-val=&quot;{{ 0 }}&quot;>
+        <div style=&quot;position:absolute; left:{{ dot1X }}px; top:{{ dot1Y }}px; width:16px; height:16px; transform:translate(-50%,-50%); background:#f6f1e4; border:1.5px solid #16261f; border-radius:50%; z-index:7; opacity:{{ dialogOp }}; transition:opacity .35s ease, left .3s ease, top .3s ease; pointer-events:none;&quot;></div>
+        <div style=&quot;position:absolute; left:{{ dot2X }}px; top:{{ dot2Y }}px; width:9px; height:9px; transform:translate(-50%,-50%); background:#f6f1e4; border:1.5px solid #16261f; border-radius:50%; z-index:7; opacity:{{ dialogOp }}; transition:opacity .35s ease, left .3s ease, top .3s ease; pointer-events:none;&quot;></div>
+        <div style=&quot;position:absolute; left:{{ dialogX }}px; top:{{ dialogY }}px; transform:translate(-50%,-50%); width:340px; max-width:62%; z-index:8; opacity:{{ dialogOp }}; transition:opacity .35s ease; pointer-events:none;&quot;>
+          <div style=&quot;background:{{ dialogHeaderColor }}; border-radius:16px 16px 0 0; padding:6px 14px; display:flex; justify-content:flex-end;&quot;>
+            <span style=&quot;font-size:10px; font-weight:700; background:#fff; color:#16261f; border-radius:9px; padding:1px 8px;&quot;>{{ dialogTag }}</span>
+          </div>
+          <div style=&quot;background:#f6f1e4; border:1.5px solid #16261f; border-top:none; border-radius:0 0 16px 16px; padding:12px 16px 14px; box-shadow:0 10px 28px rgba(22,38,31,.28);&quot;>
+            <div style=&quot;font-size:9.5px; font-weight:700; letter-spacing:.05em; color:#3a7d6e; margin-bottom:3px;&quot;>{{ dialogRole }}</div>
+            <div style=&quot;font-family:'Source Serif 4',serif; font-weight:700; font-size:16px; color:#16261f; margin-bottom:4px; line-height:1.15;&quot;>{{ dialogTitle }}</div>
+            <div style=&quot;font-size:11px; color:#33443b; line-height:1.4; overflow:hidden; display:-webkit-box; -webkit-line-clamp:8; -webkit-box-orient:vertical;&quot;>{{ dialogDesc }}</div>
+          </div>
+        </div>
+      </sc-if>
+
+      <!-- character -->
+      <div style=&quot;position:absolute; left:{{ charX }}px; top:{{ charY }}px; width:{{ charW }}px; height:{{ charH }}px; transform:translate(-50%,-85%) scaleX({{ charFlip }}); z-index:4; transition:left .05s linear, top .05s linear;&quot;>
+        <img src=&quot;falguni_retro_walking.gif&quot; alt=&quot;character&quot; style=&quot;width:100%; height:100%; image-rendering:pixelated; display:block;&quot;>
+      </div>
+
+    </div>
+
+    <!-- progress dots -->
+    <div style=&quot;flex:none; display:flex; justify-content:center; gap:8px; padding:10px 0; position:relative; z-index:6; background:#f6f1e4;&quot;>
+      <sc-for list=&quot;{{ dots }}&quot; as=&quot;d&quot; hint-placeholder-count=&quot;6&quot;>
+        <div style=&quot;width:8px; height:8px; border-radius:50%; background:{{ d.color }};&quot;></div>
+      </sc-for>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script type=&quot;text/x-dc&quot; data-dc-script data-props=&quot;{&amp;quot;$preview&amp;quot;:{&amp;quot;width&amp;quot;:1440,&amp;quot;height&amp;quot;:900}}&quot;>
+class Component extends DCLogic {
+  state = { progress: 0, boxW: 0, boxH: 0, natW: 2384, natH: 1080 };
+
+  componentDidMount() {
+    this.onScroll = () => {
+      const el = document.getElementById('p2-scroll');
+      const box = document.getElementById('p2-path-container');
+      if (!el || !box) return;
+      const rect = el.getBoundingClientRect();
+      const total = el.offsetHeight - window.innerHeight;
+      const scrolled = -rect.top;
+      const t = Math.max(0, Math.min(1, total > 0 ? scrolled / total : 0));
+      const bw = box.clientWidth, bh = box.clientHeight;
+      const img = document.getElementById('p2-bg');
+      const nw = (img &amp;&amp; img.naturalWidth) || this.state.natW;
+      const nh = (img &amp;&amp; img.naturalHeight) || this.state.natH;
+      if (Math.abs(t - this.state.progress) > 0.0008 || bw !== this.state.boxW || bh !== this.state.boxH || nw !== this.state.natW) {
+        this.setState({ progress: t, boxW: bw, boxH: bh, natW: nw, natH: nh });
+      }
+    };
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    window.addEventListener('resize', this.onScroll, { passive: true });
+    const img = document.getElementById('p2-bg');
+    if (img &amp;&amp; !img.complete) img.addEventListener('load', this.onScroll);
+    this.onScroll();
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this.onScroll);
+    window.removeEventListener('resize', this.onScroll);
+  }
+
+  // Waypoints as fractions of the BACKGROUND IMAGE (object-fit:contain aware).
+  // Traces the sand road: along the top road past houses 1-3, down the right
+  // side, then back along the bottom road past houses 4-6.
+  getWaypoints() {
+    return [
+      { x: 0.215, y: 0.310 },            // left end of top road
+      { x: 0.263, y: 0.310 },            // house 1
+      { x: 0.465, y: 0.310 },            // house 2
+      { x: 0.660, y: 0.310 },            // house 3
+      { x: 0.733, y: 0.320 },            // top-right corner
+      { x: 0.733, y: 0.620 },            // right vertical road (upper)
+      { x: 0.755, y: 0.680 },            // road jogs right
+      { x: 0.755, y: 0.870 },            // right vertical road (lower)
+      { x: 0.740, y: 0.900 },            // bottom-right corner
+      { x: 0.652, y: 0.900 },            // house 4
+      { x: 0.455, y: 0.900 },            // house 5
+      { x: 0.260, y: 0.900 },            // house 6
+      { x: 0.180, y: 0.900 }             // left end of bottom road
+    ];
+  }
+
+  getHouseData() {
+    return {
+      1: { role: 'BEFORE ANY LOGO · INDIA', title: 'No One Was Watching', desc: &quot;This house has no logo on the door. Six years of teaching French, starting at 16, and 8 internships in research, marketing and sales. The first client I ever won, the first product I ever built, the first money I ever earned. Everything after this was built on this foundation.&quot;, tag: 'STARTED AT 16', color: '#c9a06a' },
+      2: { role: 'FOUNDER &amp; PRESIDENT · NEW DELHI', title: 'Mandonna Research Consultants', desc: &quot;Everyone around me talked about youth power; nobody handed it a real project. So I built the org I couldn't find — DEI consulting run by 200+ students, taken seriously. It grew across five campuses and 17 delivered projects, in a country where almost no one thought this deeply about it.&quot;, tag: '2022–2025', color: '#7fc2b3' },
+      3: { role: 'COMMERCIAL STRATEGY LEAD · HARYANA', title: 'Ashi Creation', desc: &quot;An international textile business, and me across the table from buyers in France, Spain, Mexico and the UAE — negotiating, pricing, closing high-ticket deals on my own. This house is where I stopped calling business development a skill I was learning and started calling it one I have.&quot;, tag: '2023–2025', color: '#b7cf9c' },
+      4: { role: 'FOUNDER &amp; MANAGING DIRECTOR · PARIS', title: 'MIM Easy', desc: &quot;Applying to HEC, I watched students overpay consultants to end up at expensive schools that didn't even fit them. That maddened me into a company. Built alone: 75+ students, €22K+ in year one, servicing time cut ~40% with AI workflows — and proof I can take a product to market from zero.&quot;, tag: '2025–2026', color: '#c9a06a' },
+      5: { role: 'WOMEN IN LEADERSHIP SCHOLAR · HEC PARIS', title: 'The HEC Chapter', desc: &quot;Arrived on a Women in Leadership scholarship, then said yes to everything: consulting for a disability-services nonprofit with 180DC, faculty research on gender authority gaps, and pitching a Gen Z go-to-market strategy inside LVMH headquarters. New continent, same condition.&quot;, tag: '2025–2027', color: '#4fb3a3' },
+      6: { role: 'PARTNERSHIPS MARKETING · PARIS', title: 'Greenly', desc: &quot;I inherited a partner network of 280+ and a pile of processes held together with tape. Rebuilt the whole thing — tiering, activation, reporting — and that channel now drives a third of the business. This is my current chapter, still open.&quot;, tag: '2026–PRESENT', color: '#b7cf9c' }
+    };
+  }
+
+  // House positions as fractions of the bg image: cx/cy = house body centre,
+  // ly = terrace (roof) centre where the label sits.
+  getHouseGeo() {
+    return {
+      1: { cx: 0.263, cy: 0.175, ly: 0.130 },
+      2: { cx: 0.465, cy: 0.170, ly: 0.125 },
+      3: { cx: 0.660, cy: 0.170, ly: 0.125 },
+      4: { cx: 0.652, cy: 0.760, ly: 0.695 },
+      5: { cx: 0.455, cy: 0.765, ly: 0.700 },
+      6: { cx: 0.260, cy: 0.765, ly: 0.700 }
+    };
+  }
+
+  goToHouse(n) {
+    const el = document.getElementById('p2-scroll');
+    if (!el) return;
+    const pointIdx = { 1: 1, 2: 2, 3: 3, 4: 9, 5: 10, 6: 11 };
+    const segCount = this.getWaypoints().length - 1;
+    const t = (pointIdx[n] + 0.03) / segCount;
+    const total = el.offsetHeight - window.innerHeight;
+    const top = el.getBoundingClientRect().top + window.scrollY + t * total;
+    window.scrollTo({ top, behavior: 'smooth' });
+  }
+
+  renderVals() {
+    const wp = this.getWaypoints();
+    const segCount = wp.length - 1;
+    const t = this.state.progress;
+    let segT = t * segCount;
+    let idx = Math.floor(segT);
+    if (idx >= segCount) idx = segCount - 1;
+    if (idx < 0) idx = 0;
+    const localT = segT - idx;
+    const p0 = wp[idx], p1 = wp[idx + 1];
+    const fx = p0.x + (p1.x - p0.x) * localT;
+    const fy = p0.y + (p1.y - p0.y) * localT;
+    const flip = (p1.x - p0.x) < -0.005 ? -1 : 1;
+
+    // object-fit:contain mapping: image fraction -> container px
+    const boxW = this.state.boxW || 1440, boxH = this.state.boxH || 700;
+    const natW = this.state.natW || 2384, natH = this.state.natH || 1080;
+    const scale = Math.min(boxW / natW, boxH / natH);
+    const dispW = natW * scale, dispH = natH * scale;
+    const offX = (boxW - dispW) / 2, offY = (boxH - dispH) / 2;
+    const toX = (f) => offX + f * dispW;
+    const toY = (f) => offY + f * dispH;
+
+    // segment p0 is the house just reached; its dialog stays open along that segment
+    const idxToHouse = [0, 1, 2, 3, 0, 0, 0, 0, 0, 4, 5, 6];
+    const activeHouse = idxToHouse[idx] || 0;
+    const showDialog = activeHouse > 0 &amp;&amp; t < 0.985;
+
+    const houseData = this.getHouseData();
+    const d = houseData[activeHouse] || houseData[1];
+
+    // character size: visible subject ~ x:188-326 of 515px canvas
+    const visibleW = Math.max(70, Math.min(105, boxW * 0.052));
+    const charW = visibleW * (515 / 139);
+    const charH = charW * (225 / 515);
+    let charXpx = toX(fx);
+    let charYpx = toY(fy);
+    const halfW = charW / 2;
+    charXpx = Math.max(halfW, Math.min(boxW - halfW, charXpx));
+    // sprite is translated (-50%,-85%): spans charY-0.85h .. charY+0.15h
+    charYpx = Math.max(charH * 0.85, Math.min(boxH - charH * 0.15, charYpx));
+
+    // thought bubble fixed over the map centre (bridge/forest clearing);
+    // trailing dots run from the bubble edge toward the active house
+    const geoAll = this.getHouseGeo();
+    const dialogX = toX(0.46);
+    const dialogY = toY(0.545);
+    const hg = geoAll[activeHouse] || geoAll[1];
+    let vx = toX(hg.cx) - dialogX, vy = toY(hg.cy) - dialogY;
+    const vlen = Math.max(1, Math.hypot(vx, vy));
+    vx /= vlen; vy /= vlen;
+    const halfBW = 170, halfBH = 62;
+    const edgeR = 1 / Math.max(Math.abs(vx) / halfBW, Math.abs(vy) / halfBH);
+    const dot1X = dialogX + vx * (edgeR + 16), dot1Y = dialogY + vy * (edgeR + 16);
+    const dot2X = dialogX + vx * (edgeR + 40), dot2Y = dialogY + vy * (edgeR + 40);
+
+    const geo = this.getHouseGeo();
+    const houses = [1, 2, 3, 4, 5, 6].map((n) => ({
+      num: '0' + n,
+      title: houseData[n].title,
+      lx: toX(geo[n].cx),
+      ly: toY(geo[n].ly),
+      zx: toX(geo[n].cx),
+      zy: toY(geo[n].cy),
+      zw: dispW * 0.095,
+      zh: dispH * 0.22,
+      go: () => this.goToHouse(n)
+    }));
+
+    // forest bands filling the letterbox above/below the map
+    const forestTopH = Math.max(0, offY + 1);
+    const forestBotH = Math.max(0, offY + 1);
+    const forestTileW = 64 * scale;
+    const forestTileH = 65 * scale;
+    const forestOffX = offX;
+    const forestSideW = Math.max(0, offX + 1);
+    const forestOffY = offY;
+
+    const housePointIdx = { 1: 1, 2: 2, 3: 3, 4: 9, 5: 10, 6: 11 };
+    const dots = [1, 2, 3, 4, 5, 6].map(i => ({ color: idx >= housePointIdx[i] ? '#4fb3a3' : 'rgba(22,38,31,.18)' }));
+
+    return {
+      charX: charXpx,
+      charY: charYpx,
+      charW, charH,
+      charFlip: flip,
+      activeIdx: activeHouse,
+      dialogX, dialogY,
+      dot1X, dot1Y, dot2X, dot2Y,
+      dialogOp: showDialog ? 1 : 0,
+      dialogTag: d.tag,
+      dialogRole: d.role,
+      dialogTitle: d.title,
+      dialogDesc: d.desc,
+      dialogHeaderColor: d.color,
+      houses,
+      forestTopH, forestBotH, forestTileW, forestTileH, forestOffX, forestSideW, forestOffY,
+      dots
+    };
+  }
+}
+</script>
+</body>
+</html>
+"></iframe></div></div>
+<div class="sec" id="sec-threads"><iframe title="My Threads" loading="lazy" srcdoc="<!DOCTYPE html>
+<html>
+<head>
+<title>My Threads — Falguni Mahajan</title>
+<meta charset=&quot;utf-8&quot;>
+<meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;>
+<script src=&quot;./support.js&quot;></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;>
+  <link href=&quot;https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&amp;amp;family=Inter:wght@400;500;600;700&amp;amp;family=Press+Start+2P&amp;amp;display=swap&quot; rel=&quot;stylesheet&quot;>
+  <style>
+    @view-transition { navigation: auto; }
+    body { margin: 0; -webkit-font-smoothing: antialiased; }
+    a { color: #1f6f5c; }
+    a:hover { color: #14493d; }
+  </style>
+</helmet>
+
+<div style=&quot;height:100vh; display:flex; flex-direction:column; background:linear-gradient(rgba(246,241,228,.6), rgba(246,241,228,.6)), #f0d492 url('assets-threads-bg.png') center / cover no-repeat; font-family:'Inter',sans-serif; overflow:hidden;&quot; data-screen-label=&quot;Page 4 — My Threads&quot;>
+
+  <!-- NAV (same frozen top panel) -->
+  <div style=&quot;flex:none; display:flex; align-items:center; justify-content:space-between; padding:16px 44px; background:#f6f1e4; border-bottom:1px solid rgba(22,38,31,.08); position:relative; z-index:6;&quot;>
+    <span style=&quot;font-weight:700; font-size:18px; color:#1c2b24; font-family:'Source Serif 4',serif;&quot;>Falguni Mahajan</span>
+    <div style=&quot;display:flex; align-items:center; gap:32px;&quot;>
+      <a href=&quot;story.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Career</a>
+      <a href=&quot;threads.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Threads</a>
+      <a href=&quot;room.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Skills</a>
+      <a href=&quot;quests.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Personal Life</a><a href=&quot;map.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Where am I?</a>
+      <a href=&quot;mailto:fmahajan22@gmail.com&quot; style=&quot;text-decoration:none; background:#1c2b24; color:#f6f1e4; font-weight:600; font-size:14px; padding:9px 18px; border-radius:22px;&quot;>Say hello</a>
+    </div>
+  </div>
+
+  <!-- TITLE -->
+  <div style=&quot;flex:none; text-align:center; padding:26px 44px 8px;&quot;>
+    <h1 style=&quot;font-family:'Press Start 2P',monospace; font-size:clamp(18px,2.4vw,30px); line-height:1.3; color:#16261f; margin:0;&quot;>MY THREADS</h1>
+    <p style=&quot;margin:10px 0 0; font-size:13px; color:#5a6b61;&quot;>Unfinished opinions on whatever's been occupying my head. Pick one and connect with me. I'd love to e-meet your opinions!</p>
+  </div>
+
+  <!-- CAROUSEL -->
+  <div style=&quot;flex:1; display:flex; align-items:center; gap:14px; padding:10px 28px 26px; min-height:0;&quot;>
+
+    <button onClick=&quot;{{ prev }}&quot; style=&quot;flex:none; font-family:'Press Start 2P',monospace; font-size:16px; color:#16261f; background:#fff; border:3px solid #16261f; box-shadow:4px 4px 0 #16261f; width:52px; height:52px; cursor:pointer; display:flex; align-items:center; justify-content:center; padding:0;&quot; style-hover=&quot;background:#16261f; color:#f6f1e4;&quot; style-active=&quot;box-shadow:1px 1px 0 #16261f; transform:translate(3px,3px);&quot;>◄</button>
+
+    <div style=&quot;flex:1; height:100%; overflow:hidden; min-width:0; position:relative;&quot;>
+      <!-- girl sprite perched on the first dialog box: lies down at rest, runs while boxes slide -->
+      <div style=&quot;position:absolute; left:calc(50% - 326px); top:calc(50% - 190px - 96px); width:170px; height:104px; display:flex; align-items:flex-end; justify-content:center; z-index:5; pointer-events:none;&quot;>
+        <img src=&quot;assets-girl-lying.gif&quot; alt=&quot;girl lying&quot; style=&quot;max-width: 100%; max-height: 100%; image-rendering: pixelated; display: block; position: absolute; left: -160px; top: 19px&quot;>
+      </div>
+      <div style=&quot;display:flex; height:100%; transform:translateX({{ trackX }}%); transition:transform .5s cubic-bezier(.22,1,.36,1);&quot;>
+        <sc-for list=&quot;{{ pages }}&quot; as=&quot;pg&quot; hint-placeholder-count=&quot;2&quot;>
+          <div style=&quot;flex:0 0 100%; box-sizing:border-box; min-height:0; display:grid; grid-template-columns:repeat(3, minmax(0, 300px)); justify-content:center; align-items:center; gap:26px; padding:8px 6px;&quot;>
+            <sc-for list=&quot;{{ pg.items }}&quot; as=&quot;th&quot; hint-placeholder-count=&quot;3&quot;>
+              <div style=&quot;display:flex; flex-direction:column; position:relative; min-height:0; max-height:100%; height:min(380px, 100%);&quot;>
+                <!-- speech bubble card -->
+                <div style=&quot;flex:1; display:flex; flex-direction:column; background:#fffdf6; border:4px solid #16261f; box-shadow:8px 10px 0 rgba(22,38,31,.18); padding:16px 16px 14px; min-height:0; box-sizing:border-box;&quot;>
+                  <div style=&quot;display:flex; align-items:center; justify-content:space-between; margin-bottom:12px;&quot;>
+                    <span style=&quot;font-family:'Press Start 2P',monospace; font-size:12px; color:#16261f;&quot;>{{ th.num }}</span>
+                    <span style=&quot;font-size:10px; font-weight:700; letter-spacing:.06em; color:#3a7d6e; background:rgba(79,179,163,.14); border:1px solid rgba(58,125,110,.35); padding:2px 8px;&quot;>{{ th.tag }}</span>
+                  </div>
+                  <div style=&quot;font-family:'Source Serif 4',serif; font-weight:700; font-size:clamp(15px,1.35vw,20px); line-height:1.2; color:#16261f; margin-bottom:10px;&quot;>{{ th.title }}</div>
+                  <div style=&quot;font-size:12px; color:#33443b; line-height:1.5; overflow:hidden; display:-webkit-box; -webkit-line-clamp:6; -webkit-box-orient:vertical;&quot;>{{ th.body }}</div>
+                  <div style=&quot;margin-top:auto; padding-top:14px; display:flex;&quot;>
+                    <a href=&quot;mailto:fmahajan22@gmail.com?subject=About%20your%20threads&quot; style=&quot;font-family:'Press Start 2P',monospace; font-size:10px; text-decoration:none; color:#16261f; background:#7fc2b3; border:3px solid #16261f; box-shadow:4px 4px 0 #16261f; padding:10px 14px; display:inline-block;&quot; style-hover=&quot;background:#16261f; color:#f6f1e4;&quot; style-active=&quot;box-shadow:1px 1px 0 #16261f; transform:translate(3px,3px);&quot;>TALK TO ME</a>
+                  </div>
+                </div>
+                <!-- pixel speech tail -->
+                <div style=&quot;flex:none; height:24px; position:relative;&quot;>
+                  <div style=&quot;position:absolute; left:40px; top:0; width:26px; height:26px; background:#16261f; clip-path:polygon(0 0, 100% 0, 0 100%);&quot;></div>
+                  <div style=&quot;position:absolute; left:44px; top:0; width:13px; height:13px; background:#fffdf6; clip-path:polygon(0 0, 100% 0, 0 100%);&quot;></div>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+
+    <button onClick=&quot;{{ next }}&quot; style=&quot;flex:none; font-family:'Press Start 2P',monospace; font-size:16px; color:#16261f; background:#fff; border:3px solid #16261f; box-shadow:4px 4px 0 #16261f; width:52px; height:52px; cursor:pointer; display:flex; align-items:center; justify-content:center; padding:0;&quot; style-hover=&quot;background:#16261f; color:#f6f1e4;&quot; style-active=&quot;box-shadow:1px 1px 0 #16261f; transform:translate(3px,3px);&quot;>►</button>
+
+  </div>
+
+  <!-- page dots -->
+  <div style=&quot;flex:none; display:flex; justify-content:center; gap:10px; padding:0 0 20px;&quot;>
+    <sc-for list=&quot;{{ dots }}&quot; as=&quot;d&quot; hint-placeholder-count=&quot;2&quot;>
+      <div onClick=&quot;{{ d.go }}&quot; style=&quot;width:12px; height:12px; background:{{ d.color }}; border:2px solid #16261f; cursor:pointer;&quot;></div>
+    </sc-for>
+  </div>
+
+</div>
+</x-dc>
+<script type=&quot;text/x-dc&quot; data-dc-script data-props=&quot;{&amp;quot;$preview&amp;quot;:{&amp;quot;width&amp;quot;:1440,&amp;quot;height&amp;quot;:900}}&quot;>
+class Component extends DCLogic {
+  state = { page: 0, sliding: false, dir: 1 };
+
+  componentWillUnmount() {
+    clearTimeout(this.slideTimer);
+  }
+
+  getThreads() {
+    return [
+      { num: '01', tag: 'OPINION', title: &quot;Feminist foreign policy is strategy, not sentiment.&quot;, body: &quot;Countries that treat it as PR miss that it's actually a hard-nosed theory of stability. I've explored this in grave detail on my LinkedIn newsletter.&quot; },
+      { num: '02', tag: 'OPINION', title: &quot;Everyone is a media company now, including you.&quot;, body: &quot;Personal distribution is the new cover letter. This site itself is your evidence.&quot; },
+      { num: '03', tag: 'OPINION', title: &quot;AI won't replace juniors. It removes the excuse to train them badly.&quot;, body: &quot;If your junior's job could be fully automated, the problem was the job description, not the junior. The firms that win will use AI to give young people harder problems sooner.&quot; },
+      { num: '04', tag: 'HOT TAKE', title: &quot;Street food is fine dining with better market research.&quot;, body: &quot;A vendor who survives ten years on one Delhi corner has run more pricing experiments, demand tests and product iterations than most restaurants ever will. The tasting menu just has better lighting.&quot; },
+      { num: '05', tag: 'HOT TAKE', title: &quot;Paris coffee is a scam we've all agreed to.&quot;, body: &quot;The most romanticised café culture on earth routinely serves the most average espresso in Europe. We pay for the chair, the view and the idea of ourselves drinking it. Which, honestly, might still be worth it.&quot; },
+      { num: '06', tag: 'HOT TAKE', title: &quot;I find Inception better than Interstellar.&quot;, body: &quot;I am expecting multiple emails in my inbox about this.&quot; }
+    ];
+  }
+
+  renderVals() {
+    const threads = this.getThreads();
+    const perPage = 3;
+    const pageCount = Math.ceil(threads.length / perPage);
+    const page = Math.min(this.state.page, pageCount - 1);
+    const pages = [];
+    for (let i = 0; i < pageCount; i++) pages.push({ items: threads.slice(i * perPage, (i + 1) * perPage) });
+    const go = (p, dir) => {
+      const target = (p + pageCount) % pageCount;
+      if (target === page) return;
+      clearTimeout(this.slideTimer);
+      this.setState({ page: target, sliding: true, dir });
+      // running gif exactly while the boxes are shifting (transition is .5s)
+      this.slideTimer = setTimeout(() => this.setState({ sliding: false }), 500);
+    };
+    return {
+      pages,
+      trackX: -page * 100,
+
+      prev: () => go(page - 1, -1),
+      next: () => go(page + 1, 1),
+      dots: pages.map((_, i) => ({ color: i === page ? '#4fb3a3' : '#f6f1e4', go: () => go(i, i > page ? 1 : -1) }))
+    };
+  }
+}
+</script>
+</body>
+</html>
+"></iframe></div>
+<div class="sec" id="sec-room"><iframe title="What I Bring to the Room" loading="lazy" srcdoc="<!DOCTYPE html>
+<html>
+<head>
+<title>What I Bring to the Room — Falguni Mahajan</title>
+<meta charset=&quot;utf-8&quot;>
+<meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;>
+<script src=&quot;./support.js&quot;></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;>
+  <link href=&quot;https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&amp;amp;family=Inter:wght@400;500;600;700&amp;amp;family=Press+Start+2P&amp;amp;display=swap&quot; rel=&quot;stylesheet&quot;>
+  <style>
+    @view-transition { navigation: auto; }
+    body { margin: 0; -webkit-font-smoothing: antialiased; }
+    a { color: #1f6f5c; }
+    a:hover { color: #14493d; }
+    @keyframes popIn { 0% { transform: translate(-50%,-100%) scale(.7); opacity: 0; } 100% { transform: translate(-50%,-100%) scale(1); opacity: 1; } }
+  </style>
+</helmet>
+
+<div style=&quot;height:100vh; display:flex; flex-direction:column; background:#f6f1e4; font-family:'Inter',sans-serif; overflow:hidden;&quot; data-screen-label=&quot;Page 5 — What I Bring to the Room&quot;>
+
+  <!-- NAV (same frozen top panel) -->
+  <div style=&quot;flex:none; display:flex; align-items:center; justify-content:space-between; padding:16px 44px; background:#f6f1e4; border-bottom:1px solid rgba(22,38,31,.08); position:relative; z-index:6;&quot;>
+    <span style=&quot;font-weight:700; font-size:18px; color:#1c2b24; font-family:'Source Serif 4',serif;&quot;>Falguni Mahajan</span>
+    <div style=&quot;display:flex; align-items:center; gap:32px;&quot;>
+      <a href=&quot;story.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Career</a>
+      <a href=&quot;threads.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Threads</a>
+      <a href=&quot;room.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Skills</a>
+      <a href=&quot;quests.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Personal Life</a><a href=&quot;map.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Where am I?</a>
+      <a href=&quot;mailto:fmahajan22@gmail.com&quot; style=&quot;text-decoration:none; background:#1c2b24; color:#f6f1e4; font-weight:600; font-size:14px; padding:9px 18px; border-radius:22px;&quot;>Say hello</a>
+    </div>
+  </div>
+
+  <!-- TITLE strip above the room -->
+  <div style=&quot;flex:none; background:#241a12; text-align:center; padding:22px 20px 14px;&quot;>
+    <h1 style=&quot;font-family:'Press Start 2P',monospace; font-size:clamp(14px,1.8vw,24px); line-height:1.4; color:#f6f1e4; text-shadow:3px 3px 0 #7a5230; margin:0;&quot;>WHAT I BRING TO THE ROOM</h1>
+    <p style=&quot;font-family:'Press Start 2P',monospace; font-size:9px; color:#c9ad8a; margin:10px 0 0;&quot;>CLICK ON THE SCATTERED PAPERS TO SEE FOR YOURSELF</p>
+  </div>
+
+  <!-- ROOM STAGE -->
+  <div style=&quot;flex:1; position:relative; min-height:0; background:#241a12;&quot;>
+    <div ref=&quot;{{ stageRef }}&quot; style=&quot;position:absolute; inset:0;&quot;>
+      <img src=&quot;assets-office-bg.png&quot; alt=&quot;pixel meeting room&quot; style=&quot;position:absolute; inset:0; width:100%; height:100%; object-fit:contain; object-position:center; image-rendering:pixelated; z-index:0;&quot;>
+
+      <!-- paper hotspots: hover lights up the exact paper -->
+      <sc-for list=&quot;{{ items }}&quot; as=&quot;it&quot; hint-placeholder-count=&quot;4&quot;>
+        <sc-if value=&quot;{{ it.hovered }}&quot; hint-placeholder-val=&quot;{{ false }}&quot;>
+          <div style=&quot;position:absolute; left:{{ it.left }}px; top:{{ it.top }}px; width:{{ it.width }}px; height:{{ it.height }}px; z-index:1; pointer-events:none; image-rendering:pixelated; background-image:{{ it.bg }}; background-size:100% 100%; filter:brightness(1.4) saturate(1.2) drop-shadow(0 0 6px rgba(255,217,74,.95)) drop-shadow(0 0 16px rgba(255,217,74,.6));&quot;></div>
+        </sc-if>
+        <div onClick=&quot;{{ it.pick }}&quot; onMouseEnter=&quot;{{ it.enter }}&quot; onMouseLeave=&quot;{{ it.leave }}&quot; style=&quot;position:absolute; left:{{ it.left }}px; top:{{ it.top }}px; width:{{ it.width }}px; height:{{ it.height }}px; z-index:2; cursor:pointer;&quot; title=&quot;???&quot;></div>
+      </sc-for>
+
+
+      <!-- &quot;FIND OUT&quot; text inside the suitcase -->
+      <div style=&quot;position: absolute; left: {{ findX }}px; top: {{ findY }}px; transform: translate(-50%,-50%); z-index: 3; pointer-events: none; color: #fff; font-family: 'Press Start 2P',monospace; font-size: {{ findSize }}px; white-space: nowrap; width: 57px; height: 8px&quot;>FIND OUT!</div>
+
+      <!-- collected skills list, below the left plant -->
+      <sc-if value=&quot;{{ hasFound }}&quot; hint-placeholder-val=&quot;{{ false }}&quot;>
+        <div style=&quot;position:absolute; left:{{ listX }}px; top:{{ listY }}px; width:{{ listW }}px; z-index:4; transform:translateY(calc(-100% - 14px)); max-height:calc({{ listY }}px - 24px); overflow:hidden;&quot;>
+          <div style=&quot;background:rgba(36,26,18,.88); border:3px solid #f6f1e4; box-shadow:4px 4px 0 rgba(0,0,0,.45); padding:10px 12px;&quot;>
+            <div style=&quot;font-family:'Press Start 2P',monospace; font-size:8px; color:#ffd94a; margin-bottom:8px;&quot;>SKILLS FOUND {{ foundCount }}/15</div>
+            <sc-for list=&quot;{{ found }}&quot; as=&quot;f&quot; hint-placeholder-count=&quot;2&quot;>
+              <div style=&quot;font-family:'Press Start 2P',monospace; font-size:8px; line-height:1.7; color:#f6f1e4;&quot;>▸ {{ f }}</div>
+            </sc-for>
+          </div>
+        </div>
+      </sc-if>
+
+      <!-- skill pop-up -->
+      <sc-if value=&quot;{{ popupOpen }}&quot; hint-placeholder-val=&quot;{{ false }}&quot;>
+        <div style=&quot;position:absolute; left:{{ popupX }}px; top:{{ popupY }}px; transform:translate(-50%,-100%); width:250px; z-index:8; animation:popIn .18s ease-out; pointer-events:none;&quot;>
+          <div style=&quot;background:#fffdf6; border:3px solid #16261f; box-shadow:5px 6px 0 rgba(22,38,31,.45); padding:12px 14px;&quot;>
+            <div style=&quot;font-family:'Press Start 2P',monospace; font-size:8px; color:#a5722f; margin-bottom:7px;&quot;>{{ popupTag }}</div>
+            <div style=&quot;font-family:'Press Start 2P',monospace; font-size:11px; line-height:1.6; color:#16261f;&quot;>{{ popupSkill }}</div>
+          </div>
+          <div style=&quot;width:14px; height:14px; background:#fffdf6; border-right:3px solid #16261f; border-bottom:3px solid #16261f; transform:rotate(45deg); margin:-9px auto 0; position:relative;&quot;></div>
+        </div>
+      </sc-if>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+<script type=&quot;text/x-dc&quot; data-dc-script data-props=&quot;{&amp;quot;$preview&amp;quot;:{&amp;quot;width&amp;quot;:1440,&amp;quot;height&amp;quot;:900}}&quot;>
+class Component extends DCLogic {
+  state = { open: null, hover: null, foundIds: [], box: { w: 1200, h: 700 } };
+  stageRef = (el) => {
+    if (el &amp;&amp; !this.ro) {
+      this.el = el;
+      this.ro = new ResizeObserver(() => {
+        const r = this.el.getBoundingClientRect();
+        this.setState({ box: { w: r.width, h: r.height } });
+      });
+      this.ro.observe(el);
+    }
+  };
+  componentWillUnmount() { if (this.ro) this.ro.disconnect(); clearTimeout(this.closeTimer); }
+
+  // papers: bbox in image fractions (auto-detected); skills changeable later
+  getItems() {
+    return [
+      { id: 'm',   x: .7296, y: .8103, w: .0486, h: .0586, tag: 'BONUS',    skill: 'BONUS POINT FOR BEING CURIOUS! JUST LIKE ME :-)' },
+      { id: 's1',  x: .6948, y: .7150, w: .0445, h: .0480, tag: 'SKILL 01', skill: 'ZERO-TO-ONE THINKING' },
+      { id: 's2',  x: .7382, y: .7467, w: .0337, h: .0472, tag: 'SKILL 02', skill: 'OPPORTUNITY RECOGNITION' },
+      { id: 's3',  x: .6631, y: .7492, w: .0435, h: .0489, tag: 'SKILL 03', skill: 'CREATIVE PROBLEM-SOLVING' },
+      { id: 's4',  x: .6339, y: .7761, w: .0475, h: .0529, tag: 'SKILL 04', skill: 'CALCULATED RISK-TAKING' },
+      { id: 's5',  x: .6938, y: .7761, w: .0445, h: .0554, tag: 'SKILL 05', skill: 'BIAS FOR ACTION' },
+      { id: 's6',  x: .7715, y: .7744, w: .0475, h: .0537, tag: 'SKILL 06', skill: 'RESOURCEFUL EXECUTION' },
+      { id: 's7',  x: .8226, y: .7850, w: .0511, h: .0521, tag: 'SKILL 07', skill: 'STRATEGIC THINKING' },
+      { id: 's8',  x: .6125, y: .8249, w: .0491, h: .0546, tag: 'SKILL 08', skill: 'MARKET VALIDATION' },
+      { id: 's9',  x: .8379, y: .8583, w: .0470, h: .0546, tag: 'SKILL 09', skill: 'CUSTOMER-CENTRIC INNOVATION' },
+      { id: 's10', x: .6426, y: .8811, w: .0516, h: .0611, tag: 'SKILL 10', skill: 'BUSINESS DEVELOPMENT' },
+      { id: 's11', x: .6656, y: .8265, w: .0521, h: .0578, tag: 'SKILL 11', skill: 'PARTNERSHIP BUILDING' },
+      { id: 's12', x: .7858, y: .8314, w: .0496, h: .0570, tag: 'SKILL 12', skill: 'DATA-DRIVEN DECISION-MAKING' },
+      { id: 's13', x: .7009, y: .8762, w: .0511, h: .0627, tag: 'SKILL 13', skill: 'RESILIENCE AND ADAPTABILITY' },
+      { id: 's14', x: .7566, y: .8811, w: .0511, h: .0619, tag: 'SKILL 14', skill: 'TURNING IDEAS INTO IMPACT' }
+    ];
+  }
+
+  renderVals() {
+    const { w: boxW, h: boxH } = this.state.box;
+    const IW = 1956, IH = 1228;
+    const scale = Math.min(boxW / IW, boxH / IH);
+    const dw = IW * scale, dh = IH * scale;
+    const offX = (boxW - dw) / 2, offY = (boxH - dh) / 2;
+    const defs = this.getItems();
+    const items = defs.map((it) => {
+      const left = offX + it.x * dw, top = offY + it.y * dh;
+      const width = it.w * dw, height = it.h * dh;
+      return {
+        left, top, width, height,
+        bg: &quot;url('assets-pp-&quot; + it.id + &quot;.png')&quot;,
+        hovered: this.state.hover === it.id,
+        enter: () => this.setState({ hover: it.id }),
+        leave: () => this.setState({ hover: null }),
+        pick: () => {
+          clearTimeout(this.closeTimer);
+          const foundIds = this.state.foundIds.includes(it.id) ? this.state.foundIds : [...this.state.foundIds, it.id];
+          this.setState({ open: { id: it.id, cx: left + width / 2, cy: top }, foundIds });
+          this.closeTimer = setTimeout(() => this.setState({ open: null }), 2000);
+        }
+      };
+    });
+    const open = this.state.open;
+    const openDef = open ? defs.find((d) => d.id === open.id) : null;
+    const found = this.state.foundIds.map((id) => defs.find((d) => d.id === id).skill);
+    return {
+      stageRef: this.stageRef,
+      items,
+      hasFound: found.length > 0,
+      found,
+      foundCount: found.length,
+      listX: offX + dw * 0.015,
+      listY: Math.max(offY + 10, Math.min(offY + dh * 0.68, boxH - (46 + found.length * 14) - 12)),
+      listW: Math.max(170, dw * 0.17),
+      findX: offX + dw * 0.756,
+      findY: offY + dh * 0.665,
+      findSize: Math.max(6, dw / 190),
+      popupOpen: !!open,
+      popupX: open ? Math.max(140, Math.min(boxW - 140, open.cx)) : 0,
+      popupY: open ? Math.max(96, open.cy - 6) : 0,
+      popupTag: openDef ? openDef.tag : '',
+      popupSkill: openDef ? openDef.skill : ''
+    };
+  }
+}
+</script>
+</body>
+</html>
+"></iframe></div>
+<div class="sec" id="sec-quests"><iframe title="Side Quests" loading="lazy" srcdoc="<!DOCTYPE html>
+<html>
+<head>
+<title>Side Quests — Falguni Mahajan</title>
+<meta charset=&quot;utf-8&quot;>
+<meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;>
+<script src=&quot;./support.js&quot;></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;>
+  <link href=&quot;https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,600;0,700;1,600&amp;amp;family=Inter:wght@400;500;600;700&amp;amp;family=Press+Start+2P&amp;amp;display=swap&quot; rel=&quot;stylesheet&quot;>
+  <style>
+    @view-transition { navigation: auto; }
+    body { margin: 0; -webkit-font-smoothing: antialiased; }
+    a { color: #1f6f5c; }
+    a:hover { color: #14493d; }
+    @keyframes p6sprite { to { background-position-x: 133.3334%; } }
+  </style>
+</helmet>
+
+<div style=&quot;height:100vh; display:flex; flex-direction:column; background:linear-gradient(rgba(246,241,228,.72), rgba(246,241,228,.72)), #9dbb63 url('assets-p6-wallpaper.png') center / 520px repeat; font-family:'Inter',sans-serif; overflow:hidden;&quot; data-screen-label=&quot;Page 6 — Professional, yes&quot;>
+
+  <!-- NAV (frozen top panel) -->
+  <div style=&quot;flex:none; display:flex; align-items:center; justify-content:space-between; padding:16px 44px; background:#f6f1e4; border-bottom:1px solid rgba(22,38,31,.08); position:relative; z-index:6;&quot;>
+    <span style=&quot;font-weight:700; font-size:18px; color:#1c2b24; font-family:'Source Serif 4',serif;&quot;>Falguni Mahajan</span>
+    <div style=&quot;display:flex; align-items:center; gap:32px;&quot;>
+      <a href=&quot;story.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Career</a>
+      <a href=&quot;threads.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Threads</a>
+      <a href=&quot;room.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Skills</a>
+      <a href=&quot;quests.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Personal Life</a><a href=&quot;map.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Where am I?</a>
+      <a href=&quot;mailto:fmahajan22@gmail.com&quot; style=&quot;text-decoration:none; background:#1c2b24; color:#f6f1e4; font-weight:600; font-size:14px; padding:9px 18px; border-radius:22px;&quot;>Say hello</a>
+    </div>
+  </div>
+
+  <!-- TITLE -->
+  <div style=&quot;flex:none; text-align:center; padding:28px 44px 0;&quot;>
+    <h1 style=&quot;font-family:'Press Start 2P',monospace; font-size:clamp(24px,3.4vw,52px); line-height:1.4; color:#16261f; margin:0;&quot;>PROFESSIONAL?<span style=&quot;display:inline-block; width:.3em;&quot;></span>YES.</h1>
+    <p style=&quot;font-family:'Press Start 2P',monospace; font-size:clamp(15px,2vw,28px); color:#2f4438; margin:16px 0 0;&quot;>ONE-DIMENSIONAL? ABSOLUTELY NOT.</p>
+    <p style=&quot;font-family:'Press Start 2P',monospace; font-size:clamp(10px,1vw,15px); line-height:1.7; color:#5a6b61; margin:16px 0 0;&quot;>I DON'T HAVE A 50-50 WORK-LIFE BALANCE. I HAVE A TENDENCY TO GO ALL IN ON BOTH.</p>
+  </div>
+
+  <!-- HOUSES -->
+  <div style=&quot;flex:1; min-height:0; display:flex; align-items:stretch; justify-content:center; gap:1.2vw; padding:10px 12px 12px;&quot;>
+    <sc-for list=&quot;{{ cards }}&quot; as=&quot;c&quot; hint-placeholder-count=&quot;4&quot;>
+      <div style=&quot;position:relative; width:23.8vw; flex:none;&quot;>
+        <!-- house frame (scales with viewport; was fixed 284x373px) -->
+        <div role=&quot;img&quot; aria-label=&quot;{{ c.title }} house&quot; style=&quot;position:absolute; left:50%; transform:translateX(-50%); top:15%; height:min(80%, 31.26vw); aspect-ratio:284/373; background:url('{{ c.house }}') center / 100% 100% no-repeat; image-rendering:pixelated; z-index:1;&quot;>
+          <!-- sitting sprite -->
+          <div style=&quot;position:absolute; left:50%; bottom:82%; transform:translateX(-50%); height:{{ c.spriteH }}; aspect-ratio:{{ c.ratio }}; background:url('{{ c.strip }}') 0 0 / 400% 100% no-repeat; image-rendering:pixelated; animation:p6sprite {{ c.speed }} steps(4) infinite; z-index:2; pointer-events:none;&quot;></div>
+          <!-- content inside the wall -->
+          <div style=&quot;position:absolute; z-index:3; left:11%; right:11%; top:43%; bottom:4%; display:flex; flex-direction:column; align-items:center; text-align:center; overflow:hidden;&quot;>
+            <span style=&quot;flex:none; font-family:'Press Start 2P',monospace; font-size:0.7vw; color:#16261f; background:{{ c.chip }}; border:2px solid #16261f; padding:0.2vw 0.3vw;&quot;>{{ c.num }}</span>
+            <div style=&quot;flex:none; font-family:'Source Serif 4',serif; font-weight:700; font-size:1.3vw; line-height:1.15; color:#16261f; margin-top:2%;&quot;>{{ c.title }}</div>
+            <div style=&quot;font-size:0.82vw; line-height:1.35; color:#33443b; margin-top:3%; overflow:hidden;&quot;>{{ c.body }}</div>
+          </div>
+          <!-- footer under the house -->
+          <div style=&quot;position:absolute; z-index:3; left:50%; transform:translateX(-50%); top:101%; white-space:nowrap;&quot;>
+            <sc-if value=&quot;{{ c.plainFoot }}&quot; hint-placeholder-val=&quot;{{ true }}&quot;><div style=&quot;font-family:'Press Start 2P',monospace; font-size:0.62vw; color:#1d5aa8; letter-spacing:.02em;&quot;>{{ c.foot }}</div></sc-if>
+            <sc-if value=&quot;{{ c.secretFoot }}&quot;><button onClick=&quot;{{ unlock }}&quot; style=&quot;font-family:'Press Start 2P',monospace; font-size:0.62vw; color:#1d5aa8; letter-spacing:.02em; background:#fffdf6; border:3px solid #16261f; box-shadow:3px 3px 0 #16261f; padding:0.35vw 0.5vw; cursor:pointer;&quot; style-hover=&quot;background:#16261f; color:#f6f1e4;&quot; style-active=&quot;box-shadow:1px 1px 0 #16261f; transform:translate(2px,2px);&quot;>{{ c.foot }}</button></sc-if>
+          </div>
+        </div>
+        
+      </div>
+    </sc-for>
+  </div>
+
+  <!-- tiny secret popup -->
+  <sc-if value=&quot;{{ secretOpen }}&quot;>
+    <div onClick=&quot;{{ closeSecret }}&quot; style=&quot;position:fixed; inset:0; z-index:40; background:rgba(22,38,31,.45); display:flex; align-items:center; justify-content:center; cursor:pointer;&quot;>
+      <div style=&quot;background:#fffdf6; border:4px solid #16261f; box-shadow:10px 12px 0 rgba(22,38,31,.35); max-width:440px; margin:20px; padding:28px 30px; text-align:center;&quot;>
+        <div style=&quot;font-family:'Press Start 2P',monospace; font-size:13px; color:#1d5aa8; margin-bottom:16px;&quot;>★ TINY SECRET ★</div>
+        <div style=&quot;font-family:'Source Serif 4',serif; font-weight:600; font-size:19px; line-height:1.45; color:#16261f;&quot;>{{ secretText }}</div>
+        <div style=&quot;font-family:'Press Start 2P',monospace; font-size:8px; color:#5a6b61; margin-top:18px;&quot;>CLICK ANYWHERE TO CLOSE</div>
+      </div>
+    </div>
+  </sc-if>
+
+</div>
+</x-dc>
+<script type=&quot;text/x-dc&quot; data-dc-script data-props=&quot;{&amp;quot;$preview&amp;quot;:{&amp;quot;width&amp;quot;:1440,&amp;quot;height&amp;quot;:900}}&quot;>
+class Component extends DCLogic {
+  state = { secretOpen: false, secretText: '' };
+  renderVals() {
+    const secrets = [
+      'I rate every airport by its coffee. Changi is winning so far.',
+      'I keep a note of every meal that changed my mind about a city.',
+      'My packing list is a spreadsheet. It has version history.',
+      'I have re-argued the ending of at least three sci-fi films. Out loud. Alone.',
+      'The bag I carry most cost the least. I think about that a lot.'
+    ];
+    return {
+      secretOpen: this.state.secretOpen,
+      secretText: this.state.secretText,
+      unlock: () => this.setState({ secretOpen: true, secretText: secrets[Math.floor(Math.random() * secrets.length)] }),
+      closeSecret: () => this.setState({ secretOpen: false }),
+      cards: [
+        { num: '01', chip: '#f2b64c', house: 'assets-p6-hs-pink.png', houseRatio: '1047/908', strip: 'assets-p6-strip-bag.png',
+          ratio: '392/572', spriteH: '28.5%', insetTop: '49%', insetBottom: '14%', seatBottom: '71.5%', speed: '1.7s',
+          title: 'Luxury is my rabbit hole',
+          body: &quot;I love luxury handbags, fine fragrance and discovering Indian contemporary labels. I spend an unreasonable amount of time reading The Business of Fashion, following how luxury brands are built, and going down rabbit holes about Dior's heritage, archives and craftsmanship.&quot;,
+          foot: 'ASK FOR RECS', plainFoot: true },
+        { num: '02', chip: '#b7c8ef', house: 'assets-p6-hs-green.png', houseRatio: '1141/937', strip: 'assets-p6-strip-eat.png',
+          ratio: '325/590', spriteH: '29%', insetTop: '49%', insetBottom: '14%', seatBottom: '73%', speed: '1.5s',
+          title: 'Theatre, on weekends',
+          body: &quot;I have pursued theatre professionally alongside work and studies, spending my weekends in 25+ acting workshops and on stage. Strangely, being on stage is when I feel most like myself, even when I am playing someone else.&quot;,
+          foot: 'A VERY SERIOUS INTEREST', plainFoot: true },
+        { num: '03', chip: '#cdb6e8', house: 'assets-p6-hs-purple.png', houseRatio: '1150/1044', strip: 'assets-p6-strip-coffee.png',
+          ratio: '211/299', spriteH: '22%', insetTop: '49%', insetBottom: '14%', seatBottom: '72%', speed: '1.8s',
+          title: 'Content curation',
+          body: &quot;Content creation started as a strategic experiment to generate inbound leads for MIM Easy, but quickly became something I genuinely enjoyed. It eventually grew into my own YouTube channel, where I combine storytelling, useful advice and the occasional overthought thumbnail.&quot;,
+          foot: 'STRONG OPINIONS AVAILABLE', plainFoot: true },
+        { num: '04', chip: '#9fd8cc', house: 'assets-p6-hs-blue.png', houseRatio: '1124/1051', strip: 'assets-p6-strip-space.png',
+          ratio: '374/541', spriteH: '27.5%', insetTop: '45%', insetBottom: '14%', seatBottom: '72%', speed: '1.4s',
+          title: 'Sci-fi',
+          body: &quot;I love science fiction that leaves me with more questions than answers. Interstellar is a permanent favourite, but the real fun begins after the credits, when I can spend hours discussing alternate realities, impossible choices and whether the ending actually made sense.&quot;,
+          foot: 'UNLOCK TINY SECRET', secretFoot: true }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
+"></iframe></div>
+<!-- AUTO-SCROLLING PHOTO GALLERY (below the Personal Life section).
+     To swap a photo, replace its base64 src in BOTH sets (Set 1 and the Duplicate Set) below. -->
+<section id="fm-gallery" aria-label="Photo gallery">
+  <style>
+    #fm-gallery { background: #f6f1e4; padding: 26px 0 72px; overflow: hidden; }
+    #fm-gallery .fm-viewport {
+      overflow-x: auto; overflow-y: hidden;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    #fm-gallery .fm-viewport::-webkit-scrollbar { display: none; }
+    #fm-gallery .fm-track {
+      display: flex; width: max-content;
+      animation: fm-scroll 75s linear infinite;
+      will-change: transform;
+    }
+    /* content flows left -> right; -50% -> 0 over two identical sets = seamless loop */
+    @keyframes fm-scroll {
+      from { transform: translateX(-50%); }
+      to   { transform: translateX(0); }
+    }
+    #fm-gallery .fm-viewport:hover .fm-track { animation-play-state: paused; }
+    #fm-gallery.fm-touch-paused .fm-track { animation-play-state: paused; }
+    #fm-gallery .fm-item { flex: 0 0 auto; margin-right: 18px; height: 260px; }
+    #fm-gallery .fm-item img {
+      height: 100%; width: auto; display: block;
+      object-fit: cover; border-radius: 22px;
+      box-shadow: 0 2px 10px rgba(28,43,36,.08);
+      transition: transform .35s ease, box-shadow .35s ease;
+      user-select: none; -webkit-user-drag: none;
+    }
+    #fm-gallery .fm-item:hover img {
+      transform: scale(1.035);
+      box-shadow: 0 8px 24px rgba(28,43,36,.16);
+    }
+    @media (max-width: 1024px) { #fm-gallery .fm-item { height: 210px; margin-right: 14px; } }
+    @media (max-width: 640px)  {
+      #fm-gallery { padding: 18px 0 52px; }
+      #fm-gallery .fm-item { height: 160px; margin-right: 12px; }
+      #fm-gallery .fm-item img { border-radius: 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) { #fm-gallery .fm-track { animation: none; } }
+  </style>
+  <div class="fm-viewport">
+    <div class="fm-track">
+      <!-- ==================== SET 1: PHOTOS ==================== -->
+        <!-- Photo 1 (WhatsApp Image 2026-07-19 at 22.42.12.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-01.jpg" alt="Personal photo 1" loading="lazy" draggable="false"></div>
+        <!-- Photo 2 (WhatsApp Image 2026-07-19 at 22.42.44.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-02.jpg" alt="Personal photo 2" loading="lazy" draggable="false"></div>
+        <!-- Photo 3 (WhatsApp Image 2026-07-19 at 22.43.21.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-03.jpg" alt="Personal photo 3" loading="lazy" draggable="false"></div>
+        <!-- Photo 4 (WhatsApp Image 2026-07-19 at 22.43.45.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-04.jpg" alt="Personal photo 4" loading="lazy" draggable="false"></div>
+        <!-- Photo 5 (WhatsApp Image 2026-07-19 at 22.44.09.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-05.jpg" alt="Personal photo 5" loading="lazy" draggable="false"></div>
+        <!-- Photo 6 (WhatsApp Image 2026-07-19 at 22.44.44.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-06.jpg" alt="Personal photo 6" loading="lazy" draggable="false"></div>
+        <!-- Photo 7 (WhatsApp Image 2026-07-19 at 22.45.04.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-07.jpg" alt="Personal photo 7" loading="lazy" draggable="false"></div>
+        <!-- Photo 8 (WhatsApp Image 2026-07-19 at 22.45.32.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-08.jpg" alt="Personal photo 8" loading="lazy" draggable="false"></div>
+        <!-- Photo 9 (WhatsApp Image 2026-07-19 at 22.45.43.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-09.jpg" alt="Personal photo 9" loading="lazy" draggable="false"></div>
+        <!-- Photo 10 (WhatsApp Image 2026-07-19 at 22.45.58.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-10.jpg" alt="Personal photo 10" loading="lazy" draggable="false"></div>
+        <!-- Photo 11 (WhatsApp Image 2026-07-19 at 22.47.14.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-11.jpg" alt="Personal photo 11" loading="lazy" draggable="false"></div>
+        <!-- Photo 12 (WhatsApp Image 2026-07-19 at 22.48.33.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-12.jpg" alt="Personal photo 12" loading="lazy" draggable="false"></div>
+        <!-- Photo 13 (WhatsApp Image 2026-07-19 at 22.50.46.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-13.jpg" alt="Personal photo 13" loading="lazy" draggable="false"></div>
+        <!-- Photo 14 (WhatsApp Image 2026-07-19 at 22.51.26.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-14.jpg" alt="Personal photo 14" loading="lazy" draggable="false"></div>
+        <!-- Photo 15 (WhatsApp Image 2026-07-19 at 22.51.44.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-15.jpg" alt="Personal photo 15" loading="lazy" draggable="false"></div>
+        <!-- Photo 16 (WhatsApp Image 2026-07-19 at 22.52.27.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-16.jpg" alt="Personal photo 16" loading="lazy" draggable="false"></div>
+      <!-- ==================== DUPLICATE SET (identical copy - required for the seamless infinite loop) ==================== -->
+        <!-- Photo 1 (WhatsApp Image 2026-07-19 at 22.42.12.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-01.jpg" alt="Personal photo 1" loading="lazy" draggable="false"></div>
+        <!-- Photo 2 (WhatsApp Image 2026-07-19 at 22.42.44.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-02.jpg" alt="Personal photo 2" loading="lazy" draggable="false"></div>
+        <!-- Photo 3 (WhatsApp Image 2026-07-19 at 22.43.21.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-03.jpg" alt="Personal photo 3" loading="lazy" draggable="false"></div>
+        <!-- Photo 4 (WhatsApp Image 2026-07-19 at 22.43.45.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-04.jpg" alt="Personal photo 4" loading="lazy" draggable="false"></div>
+        <!-- Photo 5 (WhatsApp Image 2026-07-19 at 22.44.09.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-05.jpg" alt="Personal photo 5" loading="lazy" draggable="false"></div>
+        <!-- Photo 6 (WhatsApp Image 2026-07-19 at 22.44.44.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-06.jpg" alt="Personal photo 6" loading="lazy" draggable="false"></div>
+        <!-- Photo 7 (WhatsApp Image 2026-07-19 at 22.45.04.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-07.jpg" alt="Personal photo 7" loading="lazy" draggable="false"></div>
+        <!-- Photo 8 (WhatsApp Image 2026-07-19 at 22.45.32.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-08.jpg" alt="Personal photo 8" loading="lazy" draggable="false"></div>
+        <!-- Photo 9 (WhatsApp Image 2026-07-19 at 22.45.43.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-09.jpg" alt="Personal photo 9" loading="lazy" draggable="false"></div>
+        <!-- Photo 10 (WhatsApp Image 2026-07-19 at 22.45.58.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-10.jpg" alt="Personal photo 10" loading="lazy" draggable="false"></div>
+        <!-- Photo 11 (WhatsApp Image 2026-07-19 at 22.47.14.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-11.jpg" alt="Personal photo 11" loading="lazy" draggable="false"></div>
+        <!-- Photo 12 (WhatsApp Image 2026-07-19 at 22.48.33.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-12.jpg" alt="Personal photo 12" loading="lazy" draggable="false"></div>
+        <!-- Photo 13 (WhatsApp Image 2026-07-19 at 22.50.46.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-13.jpg" alt="Personal photo 13" loading="lazy" draggable="false"></div>
+        <!-- Photo 14 (WhatsApp Image 2026-07-19 at 22.51.26.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-14.jpg" alt="Personal photo 14" loading="lazy" draggable="false"></div>
+        <!-- Photo 15 (WhatsApp Image 2026-07-19 at 22.51.44.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-15.jpg" alt="Personal photo 15" loading="lazy" draggable="false"></div>
+        <!-- Photo 16 (WhatsApp Image 2026-07-19 at 22.52.27.jpeg) -->
+        <div class="fm-item"><img src="fm-photo-16.jpg" alt="Personal photo 16" loading="lazy" draggable="false"></div>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var g = document.getElementById('fm-gallery');
+    if (!g) return;
+    var vp = g.querySelector('.fm-viewport');
+    var resumeTimer = null;
+    // pause auto-scroll while the user swipes on touch devices, resume shortly after
+    vp.addEventListener('touchstart', function () {
+      clearTimeout(resumeTimer);
+      g.classList.add('fm-touch-paused');
+    }, { passive: true });
+    vp.addEventListener('touchend', function () {
+      clearTimeout(resumeTimer);
+      resumeTimer = setTimeout(function () { g.classList.remove('fm-touch-paused'); }, 2500);
+    }, { passive: true });
+  })();
+  </script>
+</section>
+
+<div class="sec" id="sec-map"><iframe title="World Map + Contact" loading="lazy" srcdoc="<!DOCTYPE html>
+<html>
+<head>
+<title>World Map — Falguni Mahajan</title>
+<meta charset=&quot;utf-8&quot;>
+<meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;>
+<script src=&quot;./support.js&quot;></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;>
+  <link href=&quot;https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,600;0,700;1,600&amp;amp;family=Inter:wght@400;500;600;700&amp;amp;family=Press+Start+2P&amp;amp;display=swap&quot; rel=&quot;stylesheet&quot;>
+  <style>
+    @view-transition { navigation: auto; }
+    body { margin: 0; -webkit-font-smoothing: antialiased; }
+    a { color: #1d5aa8; }
+    a:hover { color: #14406f; }
+    @keyframes p7globe { to { background-position-x: 125%; } }
+    @keyframes p7globeimg { to { transform: translateX(-100%); } }
+    @keyframes p7bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+  </style>
+</helmet>
+
+<div style=&quot;height:100vh; display:flex; flex-direction:column; background:linear-gradient(rgba(246,241,228,.65), rgba(246,241,228,.65)), #f6f1e4 url('assets-p7-doodle-cream.png') center / cover no-repeat; font-family:'Inter',sans-serif; overflow:hidden;&quot; data-screen-label=&quot;Page 7 — World Map + Contact&quot;>
+
+  <!-- NAV (frozen top panel) -->
+  <div style=&quot;flex:none; display:flex; align-items:center; justify-content:space-between; padding:16px 44px; background:#f6f1e4; border-bottom:1px solid rgba(22,38,31,.08); position:relative; z-index:6;&quot;>
+    <span style=&quot;font-weight:700; font-size:18px; color:#1c2b24; font-family:'Source Serif 4',serif;&quot;>Falguni Mahajan</span>
+    <div style=&quot;display:flex; align-items:center; gap:32px;&quot;>
+      <a href=&quot;story.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Career</a>
+      <a href=&quot;threads.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Threads</a>
+      <a href=&quot;room.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Skills</a>
+      <a href=&quot;quests.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Personal Life</a><a href=&quot;map.html&quot; style=&quot;text-decoration:none; color:#1c2b24; font-weight:600; font-size:14px;&quot;>Where am I?</a>
+      <a href=&quot;mailto:fmahajan22@gmail.com&quot; style=&quot;text-decoration:none; background:#1c2b24; color:#f6f1e4; font-weight:600; font-size:14px; padding:9px 18px; border-radius:22px;&quot;>Say hello</a>
+    </div>
+  </div>
+
+  <!-- BODY: left text / right globe -->
+  <div style=&quot;flex:1; min-height:0; display:flex; align-items:center; gap:2vw; padding:20px 54px 28px;&quot;>
+
+    <div style=&quot;flex:1.1; min-width:0; max-height:100%; overflow-y:auto; display:flex; flex-direction:column; justify-content:safe center; gap:20px; padding-right:6px;&quot;>
+      <div>
+        <h1 style=&quot;font-family:'Press Start 2P',monospace; font-size:clamp(26px,3.4vw,54px); line-height:1.5; color:#16261f; margin:0;&quot;>WORKED ACROSS BORDERS.</h1>
+        <p style=&quot;margin:14px 0 0; font-size:clamp(14px,1.25vw,19px); line-height:1.6; color:#33443b; max-width:640px;&quot;>Countries whose people, teams, clients, partners or institutions I have worked with — without pretending every border was home.</p>
+        <div style=&quot;display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; max-width:600px;&quot;>
+          <sc-for list=&quot;{{ countries }}&quot; as=&quot;k&quot; hint-placeholder-count=&quot;8&quot;>
+            <button onClick=&quot;{{ k.toggle }}&quot; style=&quot;font-family:'Press Start 2P',monospace; font-size:clamp(8px,.7vw,10px); color:{{ k.fg }}; background:{{ k.bg }}; border:2px solid #16261f; box-shadow:2px 2px 0 #16261f; padding:7px 9px; cursor:pointer;&quot; style-hover=&quot;background:#16261f; color:#f6f1e4;&quot; style-active=&quot;box-shadow:1px 1px 0 #16261f; transform:translate(1px,1px);&quot;>{{ k.name }}</button>
+          </sc-for>
+        </div>
+        <sc-if value=&quot;{{ openCountry }}&quot;>
+          <div style=&quot;margin-top:12px; max-width:640px; background:#fffdf6; border:3px solid #16261f; box-shadow:4px 4px 0 rgba(22,38,31,.25); padding:14px 16px; display:flex; align-items:flex-start; gap:12px;&quot;>
+            <span style=&quot;flex:none; font-family:'Press Start 2P',monospace; font-size:clamp(8px,.7vw,10px); color:#fffdf6; background:#3a7d6e; border:2px solid #16261f; padding:6px 8px;&quot;>{{ openCountry }}</span>
+            <p style=&quot;margin:0; font-size:clamp(13px,1.05vw,16px); line-height:1.55; color:#33443b;&quot;>{{ openBody }}</p>
+            <button onClick=&quot;{{ closeCountry }}&quot; style=&quot;flex:none; margin-left:auto; font-family:'Press Start 2P',monospace; font-size:10px; color:#16261f; background:none; border:none; cursor:pointer; padding:2px;&quot;>✕</button>
+          </div>
+        </sc-if>
+        <div style=&quot;display:none;&quot;>
+        </div>
+      </div>
+
+      <div style=&quot;border-top:3px solid #16261f; padding-top:20px;&quot;>
+        <div style=&quot;font-family:'Press Start 2P',monospace; font-size:clamp(9px,.85vw,12px); color:#3a7d6e; letter-spacing:.06em; margin-bottom:12px;&quot;>FINAL CHECKPOINT</div>
+        <h2 style=&quot;font-family:'Press Start 2P',monospace; font-size:clamp(17px,2vw,30px); line-height:1.5; color:#16261f; margin:0;&quot;>BRING ME THE MESSY QUESTIONS.</h2>
+        <p style=&quot;margin:14px 0 0; font-size:clamp(14px,1.25vw,19px); line-height:1.6; color:#33443b; max-width:640px;&quot;>Recruiting for strategy, building something from zero, or trying to make an impact initiative actually move? I'd love to compare notes.</p>
+        <a href=&quot;mailto:fmahajan22@gmail.com&quot; style=&quot;display:inline-block; font-family:'Source Serif 4',serif; font-weight:700; font-size:clamp(24px,2.8vw,44px); color:#16261f; text-decoration:none; border-bottom:4px solid #4fb3a3; margin-top:16px; line-height:1.3;&quot;>fmahajan22@gmail.com ↗</a>
+        <div style=&quot;display:flex; flex-wrap:wrap; gap:10px; margin-top:18px;&quot;>
+          <a href=&quot;https://www.linkedin.com/in/falgunimahajan&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; style=&quot;font-family:'Press Start 2P',monospace; font-size:clamp(8px,.65vw,10px); text-decoration:none; color:#16261f; background:#fffdf6; border:3px solid #16261f; box-shadow:3px 3px 0 #16261f; padding:10px 14px;&quot; style-hover=&quot;background:#16261f; color:#f6f1e4;&quot; style-active=&quot;box-shadow:1px 1px 0 #16261f; transform:translate(2px,2px);&quot;>LINKEDIN</a>
+          <a href=&quot;https://youtube.com/@falguni_mahajan&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; style=&quot;font-family:'Press Start 2P',monospace; font-size:clamp(8px,.65vw,10px); text-decoration:none; color:#16261f; background:#fffdf6; border:3px solid #16261f; box-shadow:3px 3px 0 #16261f; padding:10px 14px;&quot; style-hover=&quot;background:#16261f; color:#f6f1e4;&quot; style-active=&quot;box-shadow:1px 1px 0 #16261f; transform:translate(2px,2px);&quot;>YOUTUBE</a>
+          <a href=&quot;falguni-mahajan-cv.pdf&quot; download=&quot;Falguni-Mahajan-CV.pdf&quot; style=&quot;font-family:'Press Start 2P',monospace; font-size:clamp(8px,.65vw,10px); text-decoration:none; color:#16261f; background:#7fc2b3; border:3px solid #16261f; box-shadow:3px 3px 0 #16261f; padding:10px 14px;&quot; style-hover=&quot;background:#16261f; color:#f6f1e4;&quot; style-active=&quot;box-shadow:1px 1px 0 #16261f; transform:translate(2px,2px);&quot;>DOWNLOAD CV</a>
+        </div>
+        <p style=&quot;margin:16px 0 0; font-size:clamp(13px,1.05vw,16px); color:#5a6b61;&quot;>Based in Paris · replies in English, French and Hindi.</p>
+      </div>
+    </div>
+
+    <div style=&quot;flex:1; min-width:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px;&quot;>
+      <div style=&quot;width:min(38vw, 66vh); aspect-ratio:1; overflow:hidden; animation:p7bob 4s ease-in-out infinite; position:relative;&quot; style-after=&quot;content:''; position:absolute; inset:0; border-radius:50%; background:radial-gradient(circle at 38% 46%, rgba(255,255,255,0) 0 76%, rgba(255,255,255,.5) 86%, rgba(255,255,255,0) 95%); pointer-events:none;&quot;><img src=&quot;assets-p7-globe-strip.png&quot; alt=&quot;&quot; style=&quot;position:absolute; left:0; top:0; height:100%; width:500%; image-rendering:pixelated; animation:p7globeimg 2s steps(5) infinite; z-index:0;&quot;></div>
+      <div style=&quot;font-family:'Press Start 2P',monospace; font-size:clamp(8px,.7vw,11px); color:#16261f; background:#fffdf6; border:3px solid #16261f; box-shadow:3px 3px 0 #16261f; padding:10px 14px;&quot;>CURRENT LOCATION: FRANCE ▸</div>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script type=&quot;text/x-dc&quot; data-dc-script data-props=&quot;{&amp;quot;$preview&amp;quot;:{&amp;quot;width&amp;quot;:1440,&amp;quot;height&amp;quot;:900}}&quot;>
+class Component extends DCLogic {
+  state = { open: null };
+  renderVals() {
+    const BLURBS = {
+      'FRANCE': 'HEC Paris, Greenly, Kiabi research and collaborations within the French business ecosystem.',
+      'INDIA': 'Where it all started — Lady Shri Ram College in Delhi, founding Mandonna Research Consultants, and commercial strategy for Ashi Creation in Haryana.',
+      'ITALY': &quot;Worked with one of Italy's largest consulting firms to co-sponsor tradeshows and events.&quot;,
+      'CROATIA': &quot;One of my favourite partners, with whom we launched a press release across Europe.&quot;,
+      'UNITED KINGDOM': 'MIM Easy clients from the UK secured first-choice admits at leading schools — admissions strategy delivered across borders.',
+      'SPAIN': 'Market entry for Ashi Creation — demand assessment, pricing and buyer relationships that contributed to €720K in revenue.',
+      'UNITED STATES': 'Research contributed to the Boulder Summer Conference on Consumer Financial Decision Making in Colorado.',
+      'UAE': 'The second front of Ashi Creation market entry — pricing and commercial positioning for Middle Eastern retail buyers.',
+    };
+    const names = ['FRANCE', 'INDIA', 'ITALY', 'CROATIA', 'UNITED KINGDOM', 'SPAIN', 'UNITED STATES', 'UAE'];
+    const open = this.state.open;
+    return {
+      countries: names.map(n => ({
+        name: n,
+        fg: open === n ? '#f6f1e4' : '#16261f',
+        bg: open === n ? '#3a7d6e' : '#fffdf6',
+        toggle: () => this.setState({ open: open === n ? null : n })
+      })),
+      openCountry: open,
+      openBody: open ? (BLURBS[open] || '') : '',
+      closeCountry: () => this.setState({ open: null })
+    };
+  }
+}
+</script>
+</body>
+</html>
+"></iframe></div>
+
+<script>
+(function () {
+  "use strict";
+  var SECTIONS = {
+    "index.html": "sec-hero",      "story.html": "sec-story",
+    "threads.html": "sec-threads", "room.html": "sec-room",
+    "quests.html": "sec-quests",   "map.html": "sec-map"
+  };
+  var storyWrap  = document.getElementById("sec-story");
+  var storyFrame = storyWrap.querySelector("iframe");
+  var storyDoc = null;
+
+  /* ---------------- nav ---------------- */
+  function goTo(id) {
+    document.getElementById(id).scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  document.querySelectorAll("#topnav [data-goto]").forEach(function (el) {
+    el.addEventListener("click", function () { goTo(el.getAttribute("data-goto")); });
+  });
+  function navH() { return document.getElementById("topnav").offsetHeight; }
+  function setNavH() {
+    document.documentElement.style.setProperty("--navh", navH() + "px");
+  }
+  setNavH();
+  window.addEventListener("resize", setNavH);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(setNavH);
+
+  function docOf(frame) {
+    try {
+      var d = frame.contentDocument;
+      if (d && d.documentElement) return d;
+    } catch (e) { console.warn("shell: frame doc inaccessible", e); }
+    return null;
+  }
+
+  /* ------------- idempotent fixes, re-applied after every runtime render ------------- */
+  function hideInnerNav(doc) {
+    var probe = doc.querySelector('a[href="quests.html"]');
+    if (!probe) return;
+    // the nav bar is the lowest ancestor that also holds the logo text
+    var el = probe.parentElement;
+    while (el && el !== doc.body) {
+      if (el.textContent.indexOf("Falguni Mahajan") !== -1) {
+        el.style.setProperty("display", "none", "important");
+        return;
+      }
+      el = el.parentElement;
+    }
+  }
+
+  function ensureStyle(doc, id, css) {
+    if (doc.getElementById(id)) return;
+    var s = doc.createElement("style");
+    s.id = id;
+    s.textContent = css;
+    (doc.head || doc.documentElement).appendChild(s);
+  }
+
+  function contentBounds(doc) {
+    var top = Infinity, bottom = -Infinity;
+    var els = doc.body ? doc.body.querySelectorAll("*") : [];
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i], tag = el.tagName;
+      if (tag === "SCRIPT" || tag === "STYLE" || tag === "LINK") continue;
+      var cs = doc.defaultView.getComputedStyle(el);
+      if (cs.position === "fixed" || cs.display === "none") continue;
+      var r = el.getBoundingClientRect();
+      if (r.height < 2 || r.width < 2) continue;
+      if (r.top < top) top = r.top;
+      if (r.bottom > bottom) bottom = r.bottom;
+    }
+    return bottom > top ? bottom - top : 0;
+  }
+
+  function fitFrame(frame) {
+    var doc = docOf(frame);
+    if (!doc || !doc.body) return;
+    var vh = frame.clientHeight;
+    if (!vh) return;
+    var key = frame.clientWidth + "x" + vh;
+    if (frame.__fitDone === key) return;   // fitted at this size; ignore dynamic UI growth
+    doc.documentElement.style.zoom = "";
+    for (var i = 0; i < 3; i++) {
+      var h = contentBounds(doc);
+      if (!h || h <= vh + 4) break;
+      var cur = parseFloat(doc.documentElement.style.zoom || "1");
+      var z = Math.max(0.55, cur * (vh / h));
+      if (Math.abs(z - cur) < 0.01) break;
+      doc.documentElement.style.zoom = z;
+    }
+    // lock only once real content has rendered, so late React mounts still get fitted
+    if (contentBounds(doc) > vh * 0.4) frame.__fitDone = key;
+  }
+
+  function applyFixes(frame, isStory) {
+    var doc = docOf(frame);
+    if (!doc) return;
+    hideInnerNav(doc);
+    if (isStory) {
+      ensureStyle(doc, "shell-story", "html{scrollbar-width:none;-ms-overflow-style:none}" +
+        "html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}");
+      measureStory();
+      requestSync();
+    } else {
+      ensureStyle(doc, "shell-static", "html,body{overflow:hidden}");
+      fitFrame(frame);
+    }
+  }
+
+  /* ------------- story: master scroll drives the walk after a settle-in dwell ------------- */
+  function LEAD() { return Math.round(storyFrame.clientHeight * 0.5); }
+
+  var innerMax = 0;
+  var lastApplied = -1;
+  function measureStory() {
+    if (!storyDoc) return;
+    var h = storyDoc.documentElement.scrollHeight;
+    if (h > 0) {
+      innerMax = h;
+      var want = (h + LEAD()) + "px";
+      if (storyWrap.style.height !== want) storyWrap.style.height = want;
+    }
+  }
+
+  var ticking = false;
+  function syncStory() {
+    ticking = false;
+    if (!storyDoc) return;
+    var vh = storyFrame.clientHeight;
+    var maxOffset = Math.max(0, innerMax - vh);
+    var wrapTopDoc = storyWrap.getBoundingClientRect().top + window.pageYOffset;
+    var pinStart = wrapTopDoc - navH();          // scrollY at which the story is fully open
+    var offset = Math.min(maxOffset, Math.max(0, window.pageYOffset - pinStart - LEAD()));
+    var scroller = storyDoc.scrollingElement || storyDoc.documentElement;
+    if (Math.abs(scroller.scrollTop - offset) > 1.5) scroller.scrollTop = offset;
+    lastApplied = offset;
+  }
+  function requestSync() {
+    if (!ticking) { ticking = true; requestAnimationFrame(syncStory); }
+  }
+  window.addEventListener("scroll", requestSync, { passive: true });
+  window.addEventListener("resize", function () {
+    measureStory();
+    requestSync();
+    document.querySelectorAll(".sec > iframe").forEach(fitFrame);
+  });
+
+  /* ------------- input redirection inside the story frame ------------- */
+  var inertiaId = 0;
+  function stopInertia() { if (inertiaId) { cancelAnimationFrame(inertiaId); inertiaId = 0; } }
+
+  function armStoryInput(doc) {
+    doc.addEventListener("wheel", function (e) {
+      e.preventDefault();
+      stopInertia();
+      var d = e.deltaY;
+      if (e.deltaMode === 1) d *= 16;
+      else if (e.deltaMode === 2) d *= window.innerHeight;
+      window.scrollBy({ top: d, left: 0, behavior: "auto" });
+    }, { passive: false });
+
+    var lastY = 0, lastT = 0, vel = 0;
+    doc.addEventListener("touchstart", function (e) {
+      stopInertia();
+      lastY = e.touches[0].clientY; lastT = e.timeStamp; vel = 0;
+    }, { passive: true });
+    doc.addEventListener("touchmove", function (e) {
+      e.preventDefault();
+      var y = e.touches[0].clientY, t = e.timeStamp;
+      var dy = lastY - y, dt = Math.max(1, t - lastT);
+      vel = 0.8 * (dy / dt * 16.7) + 0.2 * vel;
+      lastY = y; lastT = t;
+      window.scrollBy({ top: dy, left: 0, behavior: "auto" });
+    }, { passive: false });
+    doc.addEventListener("touchend", function () {
+      var v = vel;
+      if (Math.abs(v) < 0.5) return;
+      (function coast() {
+        window.scrollBy({ top: v, left: 0, behavior: "auto" });
+        v *= 0.95;
+        inertiaId = Math.abs(v) > 0.3 ? requestAnimationFrame(coast) : 0;
+      })();
+    }, { passive: true });
+
+    // When the page scrolls ITSELF (e.g. clicking a house smooth-scrolls the walk),
+    // mirror that motion to the master scroll instead of snapping it back.
+    (doc.defaultView || window).addEventListener("scroll", function () {
+      var st = (doc.scrollingElement || doc.documentElement).scrollTop;
+      if (Math.abs(st - lastApplied) < 2) return;   // echo of our own sync write
+      var wrapTopDoc = storyWrap.getBoundingClientRect().top + window.pageYOffset;
+      lastApplied = st;
+      window.scrollTo({ top: wrapTopDoc - navH() + LEAD() + st, left: 0, behavior: "auto" });
+    }, { passive: true });
+
+    doc.addEventListener("keydown", function (e) {
+      var vh = window.innerHeight, d = 0;
+      switch (e.key) {
+        case "ArrowDown": d = 60; break;
+        case "ArrowUp": d = -60; break;
+        case "PageDown": d = vh * 0.9; break;
+        case "PageUp": d = -vh * 0.9; break;
+        case " ": d = e.shiftKey ? -vh * 0.9 : vh * 0.9; break;
+        case "Home": window.scrollTo({ top: 0, behavior: "auto" }); e.preventDefault(); return;
+        case "End": window.scrollTo({ top: document.body.scrollHeight, behavior: "auto" }); e.preventDefault(); return;
+        default: return;
+      }
+      e.preventDefault();
+      window.scrollBy({ top: d, left: 0, behavior: "auto" });
+    });
+  }
+  window.addEventListener("wheel", stopInertia, { passive: true });
+  window.addEventListener("touchstart", stopInertia, { passive: true });
+
+  /* ------------- boot: arm each frame once, then self-heal on every render ------------- */
+  function arm(frame, isStory) {
+    var doc = docOf(frame);
+    if (!doc || doc.__shellArmed) return;
+    doc.__shellArmed = true;
+
+    doc.addEventListener("click", function (e) {
+      var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+      if (!a) return;
+      var href = a.getAttribute("href");
+      if (SECTIONS[href]) { e.preventDefault(); goTo(SECTIONS[href]); }
+    }, true);
+
+    if (isStory) {
+      storyDoc = doc;
+      armStoryInput(doc);
+    }
+
+    applyFixes(frame, isStory);
+
+    // The page runtime replaces its DOM when React mounts (dc.replaceWith(hostEl))
+    // and may re-render afterwards. Re-apply fixes after any structural change.
+    var pending = 0;
+    new MutationObserver(function () {
+      clearTimeout(pending);
+      pending = setTimeout(function () { applyFixes(frame, isStory); }, 120);
+    }).observe(doc.documentElement, { childList: true, subtree: true });
+
+    // safety re-applies for late fonts/images
+    [600, 2000, 4500].forEach(function (t) {
+      setTimeout(function () { applyFixes(frame, isStory); }, t);
+    });
+    if (doc.defaultView) {
+      doc.defaultView.addEventListener("load", function () { applyFixes(frame, isStory); });
+      if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(function () { applyFixes(frame, isStory); });
+    }
+  }
+
+  function armAll() {
+    document.querySelectorAll("#sec-story .pin > iframe").forEach(function (f) { arm(f, true); });
+    document.querySelectorAll(".sec > iframe").forEach(function (f) { arm(f, false); });
+  }
+  document.querySelectorAll("iframe").forEach(function (frame) {
+    frame.addEventListener("load", armAll);
+  });
+  armAll();
+  setInterval(armAll, 1000);   // lazy frames arriving late
+})();
+</script>
+</body>
+</html>
